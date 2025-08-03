@@ -10,16 +10,16 @@
 
 TEMPLATE_TOP=$(EPICS_BASE)/templates/makeBaseApp/top
 
-SUPPORT=/corvette/home/epics/devel
+SUPPORT=/usr/local/epics/EPICS7/modules/synApps/support
 
-ASYN=$(SUPPORT)/asyn-4-45
+ASYN=$(SUPPORT)/asyn
 
 # If you don't want to install into $(TOP) then
 # define INSTALL_LOCATION_APP here
 #INSTALL_LOCATION_APP=<fullpathname>
 
 # EPICS_BASE usually appears last so other apps can override stuff:
-EPICS_BASE=/corvette/usr/local/epics-devel/base-7.0.8
+EPICS_BASE=/usr/local/epics/EPICS7/epics-base
 
 #Capfast users may need the following definitions
 #CAPFAST_TEMPLATES=

@@ -148,8 +148,8 @@ file "../../db/longin.template" { pattern
 }
 file "../../db/ai.template" { pattern
 {P,         R,      PORT,               OFFSET, BITS,  EGUL,  EGUF,   PREC,   SCAN}
-{KOYO2:,    ADC1,   K2_V3000_In_Word,   0,      -13,   -10.,    10.,    3,      "I/O Intr"}
-{KOYO2:,    ADC2,   K2_V3000_In_Word,   1,      -13,   -10.,    10.,    3,      "I/O Intr"}
+{KOYO2:,    TEMP,   K2_V3000_In_Word,   0,      0,   0,    100,    3,      "I/O Intr"}
+{KOYO2:,    ADC2,   K2_V3000_In_Word,   1,      0,   -10.,    10.,    3,      "I/O Intr"}
 }
 file "../../db/ai_average.template" { pattern
 {P,         R,      PORT,               OFFSET, BITS,  EGUL,  EGUF,   PREC,   SCAN}

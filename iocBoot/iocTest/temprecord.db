@@ -1,0 +1,6 @@
+record(ai, "plc:temp") {
+    field(DESC, "Temperature from P0100")
+    field(DTYP, "asynInt16")
+    field(INP,  "@asyn(TEMP_REG 0)MODBUS_DATA")
+    field(SCAN, "1 second")
+}
